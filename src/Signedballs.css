@@ -1,0 +1,46 @@
+.signedballs-page{
+  text-align:center;
+  padding:40px;
+}
+
+.page-title{
+  font-size:30px;
+  margin-bottom:40px;
+  color:#333;
+}
+
+.balls-container{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.ball-card{
+  width:220px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:20px;
+  box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.ball-card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.ball-card h3{
+  margin:10px 0;
+}
+
+.ball-card button{
+  background-color:#f4c542;
+  border:none;
+  padding:10px 15px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.ball-card button:hover{
+  background-color:#e0b437;
+}

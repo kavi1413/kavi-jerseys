@@ -1,20 +1,64 @@
-import React from 'react'
-import { Link } from 'react-router-dom'
+import React, { useRef } from "react";
+import emailjs from "@emailjs/browser";
+import "./Signin.css";
 
- function Signin() {
-  return (
-    <div className='ro'>
-      <ul>
-        <li><Link to="/" style={{textDecoranation:"none",colour:"chocolate"}}></Link></li>
-        <li><Link to="/Jerseys" style={{textDecoranation:"none",colour:"chocolate"}}></Link></li>
-        <li><Link to="/Signedbats" style={{textDecoranation:"none",colour:"chocolate"}}></Link></li>
-        <li><Link to="/Signedballs" style={{textDecoranation:"none",colour:"chocolate"}}></Link></li>
-        <li><Link to="/Aboutus" style={{textDecoranation:"none",colour:"chocolate"}}></Link></li>
-        <li><Link to="/Signin" style={{textDecoranation:"none",colour:"chocolate"}}></Link></li>
-        <li><Link to="/Shopenow" style={{textDecoranation:"none",colour:"chocolate"}}></Link></li>
-      </ul>
-      <h4>Home page</h4>
-    </div>
-  )
+function Signin() {
+
+const form = useRef();
+
+const sendEmail = (e) => {
+e.preventDefault();
+
+emailjs.sendForm(
+'service_exvn5ht',
+'template_ytqu0n8',
+form.current,
+'KPZYf3RgjT5IgGqtI'
+)
+.then((result) => {
+alert("Signin details sent successfully");
+})
+.catch((error) => {
+alert("Error sending mail");
+});
+
+e.target.reset();
+};
+
+return (
+<div className="signin-container">
+
+<h2>SIGN IN</h2>
+
+<form ref={form} onSubmit={sendEmail} className="signin-form">
+
+<input 
+type="name"
+name="user_name"
+placeholder="Enter your name"
+required
+ />
+
+<input
+type="email"
+name="user_email"
+placeholder="Enter your email"
+required
+/>
+
+<input
+type="password"
+name="user_password"
+placeholder="Enter password"
+required
+/>
+
+<button type="submit">Sign In</button>
+
+</form>
+
+</div>
+);
 }
-export default Signin
+
+export default Signin;

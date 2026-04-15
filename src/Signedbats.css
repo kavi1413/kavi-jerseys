@@ -1,0 +1,47 @@
+.signedbats-page{
+  text-align:center;
+  padding:40px;
+}
+
+.page-title{
+  font-size:30px;
+  margin-bottom:40px;
+  color:#333;
+}
+
+.bats-container{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.bat-card{
+  width:230px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:20px;
+  box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.bat-card img{
+  width:100%;
+  height:200px ;
+  border-radius:10px;
+}
+
+.bat-card h3{
+  margin:10px 0;
+}
+
+.bat-card button{
+  background-color:#f4c542;
+  border:none;
+  padding:10px 15px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.bat-card button:hover{
+  background-color:#e0b437;
+}

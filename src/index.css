@@ -1,3 +1,4 @@
+
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
@@ -23,11 +24,15 @@ a:hover {
 }
 
 body {
-  margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
+   margin: 0;
+   padding: 0;
+  display: block;       /* keep block */
+  width: 100%;          /* full screen */
+  min-height: 100vh;    /* full height */
+  overflow-x: hidden;   /* prevent horizontal scroll */
+  background-color: #242424; /* maintain dark bg */
+  color: rgba(255, 255, 255, 0.87);
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
 }
 
 h1 {

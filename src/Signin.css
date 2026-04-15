@@ -1,0 +1,36 @@
+.signin-container{
+text-align:center;
+margin-top:100px;
+}
+
+.signin-container h2{
+font-size:28px;
+margin-bottom:20px;
+}
+
+.signin-form{
+display:flex;
+flex-direction:column;
+width:300px;
+margin:auto;
+}
+
+.signin-form input{
+padding:10px;
+margin:10px 0;
+border:1px solid gray;
+border-radius:5px;
+}
+
+.signin-form button{
+padding:10px;
+background-color:chocolate;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.signin-form button:hover{
+background-color:brown;
+}

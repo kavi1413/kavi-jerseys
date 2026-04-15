@@ -1,0 +1,66 @@
+/* Full page background */
+.home-container {
+  height: 625px;
+  background-image: url(assets/csk2.1.jpeg); /* CSK image */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* Hero section */
+.hero {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #c7bfbf;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 50px;
+  color: #e9db15;
+}
+
+.hero h3 {
+  font-style: italic;
+  font-size: 30px;
+  margin: 10px 0;
+  color: white;
+}
+
+/* Button */
+.btn {
+  padding: 12px 25px;
+  background: #ffd700;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  position: relative;
+  z-index: 1;
+}
+
+.btn:hover {
+  background: orange;
+  transform: scale(1.05);
+}
+.footer {
+  background-color: rgba(172, 159, 159, 0.7); /* semi-transparent black */
+  color: #030e70;
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.footer a {
+  color: #ffd700; /* CSK yellow */
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
